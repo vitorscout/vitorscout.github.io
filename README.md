@@ -30,7 +30,7 @@ python -m http.server 8765 --directory portfolio
 ```
 Depois abra http://localhost:8765
 
-## Publicar no GitHub Pages
-1. Crie um repositório público (ex.: `ovitorscout.github.io` para ficar com esse endereço).
-2. Suba o conteúdo da pasta `portfolio/` na raiz do repositório.
-3. Em Settings → Pages, escolha a branch `main` e a pasta `/ (root)`.
+## Publicação
+No ar em https://vitorscout.github.io (repositório `vitorscout/vitorscout.github.io`, organização gratuita no GitHub).
+Para atualizar: commit e push nesta pasta. O site muda em cerca de 40 segundos.
+O endereço antigo, vcunha71.github.io, só redireciona para o novo.
